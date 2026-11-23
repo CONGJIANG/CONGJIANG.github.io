@@ -31,6 +31,8 @@ Email: Cong.Jiang[at]downstate.edu
 
 <div class="news-recent">
 
+`Nov 2026` Joined the NIH-funded Multicenter AIDS Cohort Study/Women’s Interagency HIV Study Combined Cohort Study (MWCCS) as a Co-Investigator, focusing on HIV, aging, and multimorbidity.
+
 `Jul 2026`  Joined the Department of Epidemiology and Biostatistics at SUNY Downstate Health Sciences University as an Assistant Professor.
 
 `May 2026`  Our work on causal indirect effects under assay quantification limits was posted on [[arXiv]](https://arxiv.org/abs/2605.20615).
@@ -39,11 +41,11 @@ Email: Cong.Jiang[at]downstate.edu
 
 `Mar 2026`  Welcomed my baby girl and went on paternity leave.
 
-`Feb 2026`  Invited seminar speaker, Department of Epidemiology & Biostatistics, Texas A&M University.
-
 </div>
 
 <div class="news-old">
+
+`Feb 2026`  Invited seminar speaker, Department of Epidemiology & Biostatistics, Texas A&M University.
 
 `Dec 2025`  Invited reviewer for the ASA Biometrics Section 2026 Early Career Paper Award Competition.
 
