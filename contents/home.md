@@ -6,6 +6,8 @@ His methodological research spans estimation of average and heterogeneous causal
 
 His research has been supported by NIH/NHLBI grant U01HL146202 (Co-Investigator), a Canadian Institutes of Health Research (CIHR) Project Grant on test-negative designs (ranked second in committee review; Co-Investigator), the Centre de Recherches Mathématiques StatLab Fellowship, and the [Ontario Institute for Cancer Research (Bio)statistics Training Initiative Fellowship](https://oicr.on.ca/wp-content/uploads/2018/11/BTI-Fellowship-Applicant-Guide-November-2018.pdf).
 
+He contributes to the scientific community through grant review, journal peer review, and conference service. He has been invited to serve as an external reviewer for the [Natural Sciences and Engineering Research Council of Canada (NSERC) Discovery Grants Program](https://nserc-crsng.canada.ca/en/funding-opportunity/discovery-grants-program-individual) and has reviewed for numerous journals, including the *Journal of the American Statistical Association*, *The Annals of Applied Statistics*, *Statistics in Medicine*, *Epidemiology*, and the *Electronic Journal of Statistics*. He has also served as a reviewer for scientific conferences and award competitions and organized invited sessions at international statistical meetings.
+
 Fun fact: His given name, “Cong” (聪), is pronounced like *Ts’ong* — rhyming roughly with [*tsʰong*](https://translate.google.com/?sl=zh-CN&tl=en&text=%E8%81%AA&op=translate&utm_source=chatgpt.com). In Chinese, it conveys the idea of being clear-minded, thoughtful, and perceptive — apparently his family set the expectations early. 😄
 
 Email: Cong.Jiang[at]downstate.edu
@@ -30,6 +32,8 @@ Email: Cong.Jiang[at]downstate.edu
 #### News
 
 <div class="news-recent">
+
+`Nov 2026` Invited to serve as an external reviewer for the Natural Sciences and Engineering Research Council of Canada (NSERC) Discovery Grants Program.
 
 `Nov 2026` Joined the NIH-funded Multicenter AIDS Cohort Study/Women’s Interagency HIV Study Combined Cohort Study (MWCCS) as a Co-Investigator, focusing on HIV, aging, and multimorbidity.
 
