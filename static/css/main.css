@@ -130,5 +130,9 @@ header h2 {
   color: #3f48cc !important;
 }
 
+/* Consistent list font size on Awards & Service page */
+#awards-md li {
+    font-size: 1.05rem;
+}
 
 
