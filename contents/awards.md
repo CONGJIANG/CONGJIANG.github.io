@@ -28,7 +28,9 @@
 
 **Grant review service**:
 
--   Natural Sciences and Engineering Research Council of Canada (NSERC), Discovery Grants Program (External Reviewer, 2027)
+::: {style="font-size: 1rem;"}
+- Natural Sciences and Engineering Research Council of Canada (NSERC), Discovery Grants Program (External Reviewer, 2027)
+:::
 
 **Peer-review service**: *Statistics in Medicine (10+), Journal of the American Statistical Association (×2), Annals of Applied Statistics (1), Stat (1), Epidemiology (1), Electronic Journal of Statistics (×2), International Journal of Biostatistics (×3), Journal of Causal Inference (×4), Vaccine (×2), Clinical Trials (×2), The Journal of Infectious Diseases (×2), BMC Medical Research Methodology (×2), BMC Medical Informatics and Decision Making (×2), ACM TKDD (1), Frontiers in Behavioral Economics (×2), Scientific Reports (×2)*
 
