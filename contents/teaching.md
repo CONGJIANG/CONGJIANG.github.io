@@ -1,4 +1,8 @@
-*I enjoy teaching statistics, machine learning, and biostatistics through applied examples, computational practice, and student-centered discussion. My teaching experience spans probability, mathematical statistics, computational statistics, biostatistics, and statistical learning.*
+#### Instructor, SUNY Downstate Health Sciences University, *Department of Epidemiology and Biostatistics*
+
+- [**BIOS 5204: Statistical Computer Applications**](https://congjiang.github.io/BIOS5204/) — *Spring 2027*
+
+- **BIOS 7301: Applied Statistics and Data Mining** — *Spring 2027*
 
 #### Teaching Assistant, University of Waterloo,  *Department of Statistics and Actuarial Science*
 
