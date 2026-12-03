@@ -1,6 +1,12 @@
 #### Instructor, SUNY Downstate Health Sciences University, *Department of Epidemiology and Biostatistics*
 
-- [**BIOS 5204: Statistical Computer Applications**](https://congjiang.github.io/BIOS5204/) — *Spring 2027*
+- **BIOS 5204: Statistical Computer Applications**
+  <a href="https://congjiang.github.io/BIOS5204/"
+     target="_blank" rel="noopener noreferrer"
+     title="Course website" aria-label="Course website">
+    <i class="fas fa-globe"></i>
+  </a>
+  *Spring 2027*
 
 - **BIOS 7301: Applied Statistics and Data Mining** — *Spring 2027*
 
