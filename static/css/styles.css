@@ -11072,4 +11072,21 @@ footer a:hover {
 }
 
 
+.course-link {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    margin-left: 6px;
+    color: #06469b;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
 
+.course-link:hover {
+    color: #007bff;
+}
+
+.course-link svg {
+    width: 20px;
+    height: 20px;
+}
