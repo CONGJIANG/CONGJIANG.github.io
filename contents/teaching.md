@@ -1,12 +1,10 @@
-#### Instructor, SUNY Downstate Health Sciences University
-
-*Department of Epidemiology and Biostatistics*
+#### Instructor, SUNY Downstate Health Sciences University, *Department of Epidemiology and Biostatistics*
 
 **Spring 2027**
 
-- BIOS 5204: Statistical Computer Applications <a href="https://congjiang.github.io/BIOS5204/" class="course-link" target="_blank" rel="noopener noreferrer" title="Course website" aria-label="BIOS 5204 course website"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/></svg></a>
+- **BIOS 5204: Statistical Computer Applications** | <a href="https://congjiang.github.io/BIOS5204/" class="course-link" target="_blank" rel="noopener noreferrer" title="Course website" aria-label="BIOS 5204 course website"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/></svg></a>
 
-- BIOS 7301: Applied Statistics and Data Mining
+- **BIOS 7301: Applied Statistics and Data Mining**
 
 
 #### Teaching Assistant, University of Waterloo,  *Department of Statistics and Actuarial Science*
