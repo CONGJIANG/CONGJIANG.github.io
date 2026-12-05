@@ -2,7 +2,7 @@
 
 const content_dir = 'contents/'
 const config_file = 'config.yml'
-const section_names = ['home', 'publications', 'teaching', 'awards', 'reading']
+const section_names = ['home', 'publications', 'teaching', 'awards', 'talks', 'reading']
 
 
 window.addEventListener('DOMContentLoaded', event => {
@@ -50,6 +50,7 @@ window.addEventListener('DOMContentLoaded', event => {
     // Marked
     marked.use({ mangle: false, headerIds: false })
     section_names.forEach((name, idx) => {
+        if (!document.getElementById(name + '-md')) return;
         fetch(content_dir + name + '.md')
             .then(response => response.text())
             .then(markdown => {
@@ -57,7 +58,7 @@ window.addEventListener('DOMContentLoaded', event => {
                 document.getElementById(name + '-md').innerHTML = html;
             }).then(() => {
                 // MathJax
-                MathJax.typeset();
+                if (typeof MathJax !== "undefined" && MathJax.typeset) MathJax.typeset();
             })
             .catch(error => console.log(error));
     })

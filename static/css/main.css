@@ -136,3 +136,10 @@ header h2 {
 }
 
 
+
+/* Home identity heading; preserve existing hero and avatar behavior. */
+.personal-heading { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; padding-right: 155px; margin-bottom: 1.1rem; }
+.personal-heading h1 { font-size: clamp(1.9rem, 4vw, 2.625rem); font-weight: 700; color: #243E34; line-height: 1.15; margin: 0 0 .45rem; }
+.personal-heading .personal-position { font-size: clamp(1rem, 2vw, 1.4375rem); color: #59645F; line-height: 1.35; margin: 0 0 .3rem; }
+.personal-heading .personal-affiliation { font-size: 1.0625rem; color: #59645F; line-height: 1.4; margin: 0; }
+@media (max-width: 575px) { .personal-heading { padding-right: 105px; } .personal-heading .personal-affiliation { font-size: .9rem; } }
