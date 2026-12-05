@@ -5,7 +5,7 @@
 
 #### 2026
 
-- **[Symposium on Data Science and Statistics (SLDS)](https://asa-slds.github.io/slds2026/)** — November 2026  
+- **[Statistical Learning and Data Science (SLDS): Inference and Intelligence](https://asa-slds.github.io/slds2026/)** — November 2026  
   *Evaluating Causal Indirect Effects When Mediators Are Left-Censored by Assay Limit of Quantification.*
 
 - **EHR/Missing Data Working Group, Harvard T.H. Chan School of Public Health** — Boston, USA  
