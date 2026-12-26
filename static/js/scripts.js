@@ -65,39 +65,48 @@ window.addEventListener('DOMContentLoaded', event => {
 
 }); 
 
-// Short blue cursor trail. Reuse eight dots and let the browser fade them.
+// Smooth green cursor trail
 window.addEventListener('DOMContentLoaded', () => {
-    const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)');
-    const dots = [];
-    let next = 0, last = null;
-
-    function clearTrail() {
-        dots.forEach(dot => dot.getAnimations().forEach(animation => animation.cancel()));
-        last = null;
+  const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  const dots = Array.from({length: 14}, () => {
+    const el = document.createElement('span');
+    el.setAttribute('aria-hidden', 'true');
+    el.style.cssText = 'position:fixed;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#10b981;pointer-events:none;opacity:0;z-index:9999';
+    document.body.appendChild(el);
+    return {el, x:0, y:0};
+  });
+  let x, y, last, frame = 0;
+  function stop() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    dots.forEach(d => d.el.style.opacity = 0);
+  }
+  function draw(now) {
+    const fade = Math.min(1, (420 - (now - last)) / 250);
+    if (fade <= 0) return stop();
+    let a = x, b = y;
+    dots.forEach((d, i) => {
+      const t = 1 - i / dots.length;
+      d.x += (a - d.x) * 0.32;
+      d.y += (b - d.y) * 0.32;
+      a = d.x;
+      b = d.y;
+      d.el.style.transform = 'translate(' + a + 'px,' + b + 'px) scale(' + (0.3 + 0.7*t) + ')';
+      d.el.style.opacity = 0.55 * t * fade;
+    });
+    frame = requestAnimationFrame(draw);
+  }
+  window.addEventListener('pointermove', e => {
+    if (!motion.matches || e.pointerType !== 'mouse') return;
+    x = e.clientX;
+    y = e.clientY;
+    last = performance.now();
+    if (!frame) {
+      dots.forEach(d => { d.x = x; d.y = y; });
+      frame = requestAnimationFrame(draw);
     }
-
-    window.addEventListener('pointermove', event => {
-        if (!enabled.matches || event.pointerType !== 'mouse') return;
-        const {clientX: x, clientY: y} = event;
-        if (last && Math.hypot(x - last.x, y - last.y) < 4) return;
-        last = {x, y};
-        if (!dots[next]) {
-            const dot = document.createElement('span');
-            dot.setAttribute('aria-hidden', 'true');
-            dot.style.cssText = 'position:fixed;top:0;left:0;width:8px;height:8px;border-radius:50%;background:#10b981;opacity:0;pointer-events:none;z-index:9999';
-            document.body.appendChild(dot);
-            dots.push(dot);
-        }
-        const dot = dots[next];
-        next = (next + 1) % 14;
-        dot.getAnimations().forEach(animation => animation.cancel());
-        const position = 'translate(' + (x - 4) + 'px,' + (y - 4) + 'px)';
-        dot.animate([
-            {transform: position, opacity: 0.55},
-            {transform: position + ' scale(0.2)', opacity: 0}
-        ], 300);
-    }, {passive: true});
-    enabled.addEventListener('change', clearTrail);
-    document.documentElement.addEventListener('pointerleave', clearTrail);
-    window.addEventListener('blur', clearTrail);
+  });
+  window.addEventListener('blur', stop);
+  document.documentElement.addEventListener('pointerleave', stop);
+  motion.addEventListener('change', stop);
 });
