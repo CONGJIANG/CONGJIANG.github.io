@@ -64,3 +64,40 @@ window.addEventListener('DOMContentLoaded', event => {
     })
 
 }); 
+
+// Short blue cursor trail. Reuse eight dots and let the browser fade them.
+window.addEventListener('DOMContentLoaded', () => {
+    const enabled = matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)');
+    const dots = [];
+    let next = 0, last = null;
+
+    function clearTrail() {
+        dots.forEach(dot => dot.getAnimations().forEach(animation => animation.cancel()));
+        last = null;
+    }
+
+    window.addEventListener('pointermove', event => {
+        if (!enabled.matches || event.pointerType !== 'mouse') return;
+        const {clientX: x, clientY: y} = event;
+        if (last && Math.hypot(x - last.x, y - last.y) < 4) return;
+        last = {x, y};
+        if (!dots[next]) {
+            const dot = document.createElement('span');
+            dot.setAttribute('aria-hidden', 'true');
+            dot.style.cssText = 'position:fixed;top:0;left:0;width:8px;height:8px;border-radius:50%;background:#10b981;opacity:0;pointer-events:none;z-index:9999';
+            document.body.appendChild(dot);
+            dots.push(dot);
+        }
+        const dot = dots[next];
+        next = (next + 1) % 8;
+        dot.getAnimations().forEach(animation => animation.cancel());
+        const position = 'translate(' + (x - 4) + 'px,' + (y - 4) + 'px)';
+        dot.animate([
+            {transform: position, opacity: 0.3},
+            {transform: position + ' scale(0.2)', opacity: 0}
+        ], 160);
+    }, {passive: true});
+    enabled.addEventListener('change', clearTrail);
+    document.documentElement.addEventListener('pointerleave', clearTrail);
+    window.addEventListener('blur', clearTrail);
+});
