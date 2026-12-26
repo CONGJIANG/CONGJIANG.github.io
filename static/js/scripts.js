@@ -89,13 +89,13 @@ window.addEventListener('DOMContentLoaded', () => {
             dots.push(dot);
         }
         const dot = dots[next];
-        next = (next + 1) % 8;
+        next = (next + 1) % 14;
         dot.getAnimations().forEach(animation => animation.cancel());
         const position = 'translate(' + (x - 4) + 'px,' + (y - 4) + 'px)';
         dot.animate([
-            {transform: position, opacity: 0.3},
+            {transform: position, opacity: 0.55},
             {transform: position + ' scale(0.2)', opacity: 0}
-        ], 160);
+        ], 300);
     }, {passive: true});
     enabled.addEventListener('change', clearTrail);
     document.documentElement.addEventListener('pointerleave', clearTrail);
