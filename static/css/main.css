@@ -157,3 +157,9 @@ header h2 {
         display: block !important;
     }
 }
+
+/* Unified font size for invited talks */
+#talks-md li {
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
