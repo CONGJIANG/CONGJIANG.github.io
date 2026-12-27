@@ -143,3 +143,17 @@ header h2 {
 .personal-heading .personal-position { font-size: clamp(1rem, 2vw, 1.4375rem); color: #59645F; line-height: 1.35; margin: 0 0 .3rem; }
 .personal-heading .personal-affiliation { font-size: 1.0625rem; color: #59645F; line-height: 1.4; margin: 0; }
 @media (max-width: 575px) { .personal-heading { padding-right: 105px; } .personal-heading .personal-affiliation { font-size: .9rem; } }
+
+/* Responsive banner for mobile devices */
+@media screen and (max-width: 900px) {
+    .top-section {
+        height: auto !important;
+        overflow: hidden !important;
+    }
+
+    .top-section-img {
+        width: 100% !important;
+        height: auto !important;
+        display: block !important;
+    }
+}
