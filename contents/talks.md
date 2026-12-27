@@ -1,11 +1,12 @@
 #### Upcoming
 
-- **American Causal Inference Conference (ACIC)** — February 2027  
+- **American Causal Inference Conference (ACIC) 2027** — Pittsburgh, USA 
   Invited session: *Advancing Causal Inference and Optimal Treatment Policies under Interference.*
 
 #### 2026
 
-- **[Statistical Learning and Data Science (SLDS): Inference and Intelligence](https://asa-slds.github.io/slds2026/)** — November 2026  
+- **[ASA Statistical Learning and Data Science (SLDS) 2026: Inference and Intelligence](https://asa-slds.github.io/slds2026/)** — Brooklyn, USA  
+  Invited session: *Robust Inference & Learning Strategies in Modern Data Science*  
   *Evaluating Causal Indirect Effects When Mediators Are Left-Censored by Assay Limit of Quantification.*
 
 - **EHR/Missing Data Working Group, Harvard T.H. Chan School of Public Health** — Boston, USA  
