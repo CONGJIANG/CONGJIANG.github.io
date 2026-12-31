@@ -33,6 +33,8 @@ Email: Cong.Jiang[at]downstate.edu
 
 <div class="news-recent">
 
+`Dec 2026` Our paper on causal indirect effects under assay quantification limits has been accepted for publication in *Biostatistics*. [\[arXiv\]](https://arxiv.org/abs/2605.20615)
+
 `Nov 2026` Invited to serve as an external reviewer for the Natural Sciences and Engineering Research Council of Canada (NSERC) Discovery Grants Program.
 
 `Nov 2026` Joined the NIH-funded Multicenter AIDS Cohort Study/Women’s Interagency HIV Study Combined Cohort Study (MWCCS) as a Co-Investigator, focusing on HIV, aging, and multimorbidity.
